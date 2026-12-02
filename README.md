@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=MLOps-Iris-API&fontSize=62&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=End-to-End%20ML%20Training%2C%20Quality%20Gating%20%26%20Dockerized%20FastAPI%20Inference&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=MLOps-Iris-API&fontSize=62&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=End-to-End%20ML%20Training%2C%20Quality%20Gating%20and%20Dockerized%20FastAPI%20Inference&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
 
 [![MLOps Train, Validate & Containerize](https://github.com/SubashSK777/MLOps-Iris-API/actions/workflows/ml_ci.yml/badge.svg)](https://github.com/SubashSK777/MLOps-Iris-API/actions/workflows/ml_ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.12--slim-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
